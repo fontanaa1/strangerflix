@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stranger Things: Galeria de Vídeos</title>
+    <!-- Carrega o arquivo CSS temático -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Carrega o Tailwind CSS para utilitários de layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Configuração do Tailwind CSS
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'st-red': '#ff0000',
+                        'st-dark': '#111111',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen p-4 sm:p-8">
+    
+    <header class="text-center mb-12">
+        <h1 class="stranger-glow text-6xl sm:text-8xl font-bold mb-4 uppercase tracking-wider">
+            Strangerflix
+        </h1>
+        <p class="text-gray-300 text-xl font-mono">
+            Bem-vindo ao Mundo Invertido. Prepare-se para a nostalgia!
+        </p>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+        <!-- Título da Galeria -->
+        <h2 class="text-3xl sm:text-4xl font-bold text-center text-red-500 mb-8 border-b-2 border-red-700 pb-4">
+            Galeria de Vídeos Oficiais
+        </h2>
+
+        <!-- Grid Responsivo para os Vídeos -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-6 gap-y-10">
+            
+            <!-- Componente de Card de Vídeo (Novo Estilo YouTube) -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/gWbJTzmDMO0" 
+                        title="Stranger Things 5 | Teaser Oficial | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <!-- Metadados do Vídeo -->
+                <div class="p-3 flex space-x-3 items-start">
+                    <!-- Ícone do Canal (Placeholder Temático) -->
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    
+                    <div class="flex-grow min-w-0">
+                        <!-- Título do Vídeo -->
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Stranger Things 5 | Teaser Oficial | Netflix</p>
+                        
+                        <!-- Canal e Verificação -->
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix Brasil</span>
+                            <span class="ml-1 text-red-500 font-extrabold" title="Verificado">✓</span> 
+                        </div>
+                        
+                        <!-- Visualizações e Data -->
+                        <p class="text-gray-500 text-xs">750 mil visualizações • há 4 dias</p>
+                    </div>
+
+                    <!-- Menu de Opções (3 pontos) -->
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">
+                        &#8942; 
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vídeo 2: RaoJ3Ij3778 -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/RaoJ3Ij3778" 
+                        title="O Despertar da Onze | Stranger Things 4 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">O Despertar da Onze | Stranger Things 4 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Still Watching Netflix</span>
+                            <span class="ml-1 text-red-500 font-extrabold" title="Verificado">✓</span> 
+                        </div>
+                        <p class="text-gray-500 text-xs">820 mil visualizações • há 5 meses</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+
+            <!-- Vídeo 3: aPnW1OZaTek -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/aPnW1OZaTek" 
+                        title="Os Melhores Momentos de Eddie Munson | Stranger Things 4 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Os Melhores Momentos de Eddie Munson | Stranger Things 4 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix</span>
+                        </div>
+                        <p class="text-gray-500 text-xs">4.1 mi de visualizações • há 1 ano</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+
+            <!-- Vídeo 4: blXH9_i2CRk -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/blXH9_i2CRk" 
+                        title="O Desfecho de Vecna (Temporada 4 - Volume 2) | Stranger Things | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">O Desfecho de Vecna (Temporada 4 - Volume 2) | Stranger Things | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix Brasil</span>
+                            <span class="ml-1 text-red-500 font-extrabold" title="Verificado">✓</span> 
+                        </div>
+                        <p class="text-gray-500 text-xs">1.9 mi de visualizações • há 2 anos</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+
+            <!-- Vídeo 5: gWvLIpZp_T8 -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/gWvLIpZp_T8" 
+                        title="Cena de Max e Vecna | Stranger Things 4 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Cena de Max e Vecna | Stranger Things 4 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix</span>
+                        </div>
+                        <p class="text-gray-500 text-xs">8.9 mi de visualizações • há 2 anos</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+            
+            <!-- Vídeo 6: cElBzp69oRA -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/cElBzp69oRA" 
+                        title="Mike, o Herói | Stranger Things 4 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Mike, o Herói | Stranger Things 4 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix Brasil</span>
+                            <span class="ml-1 text-red-500 font-extrabold" title="Verificado">✓</span> 
+                        </div>
+                        <p class="text-gray-500 text-xs">510 mil visualizações • há 2 anos</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+
+            <!-- Vídeo 7: jag1zmo4dmU -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/jag1zmo4dmU" 
+                        title="Nancy e Robin no Laboratório | Stranger Things 4 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Nancy e Robin no Laboratório | Stranger Things 4 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix</span>
+                        </div>
+                        <p class="text-gray-500 text-xs">950 mil visualizações • há 2 anos</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+            
+            <!-- Vídeo 8: 2A7UyTCXLk4 -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/2A7UyTCXLk4" 
+                        title="Músicas Favoritas de Steve Harrington | Stranger Things 4 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Músicas Favoritas de Steve Harrington | Stranger Things 4 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix Brasil</span>
+                            <span class="ml-1 text-red-500 font-extrabold" title="Verificado">✓</span> 
+                        </div>
+                        <p class="text-gray-500 text-xs">380 mil visualizações • há 3 anos</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+            
+            <!-- Vídeo 9: uo18E2t9wF4 -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/uo18E2t9wF4" 
+                        title="Trailer Oficial | Stranger Things 3 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Trailer Oficial | Stranger Things 3 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix</span>
+                        </div>
+                        <p class="text-gray-500 text-xs">2.4 mi de visualizações • há 4 anos</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+            
+            <!-- Vídeo 10: X_n-qfYUEJk -->
+            <div class="video-card bg-st-dark rounded-lg">
+                <div class="video-responsive rounded-t-lg">
+                    <iframe 
+                        src="https://www.youtube.com/embed/X_n-qfYUEJk" 
+                        title="Trailer Oficial | Stranger Things 2 | Netflix" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div class="p-3 flex space-x-3 items-start">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-st-red border border-gray-700 shadow-lg shadow-st-red/50"></div>
+                    <div class="flex-grow min-w-0">
+                        <p class="text-white text-base font-semibold line-clamp-2 leading-snug hover:text-red-500 transition-colors">Trailer Oficial | Stranger Things 2 | Netflix</p>
+                        <div class="flex items-center text-gray-400 text-sm mt-1">
+                            <span>Netflix Brasil</span>
+                            <span class="ml-1 text-red-500 font-extrabold" title="Verificado">✓</span> 
+                        </div>
+                        <p class="text-gray-500 text-xs">1.5 mi de visualizações • há 5 anos</p>
+                    </div>
+                    <div class="text-white ml-auto text-xl cursor-pointer hover:text-red-500 transition-colors">&#8942;</div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center mt-12 py-4 border-t-2 border-red-800 text-gray-500 text-sm">
+        <p>Apenas para diversão. Todos os direitos reservados à Netflix.</p>
+    </footer>
+
+</body>
+</html>
